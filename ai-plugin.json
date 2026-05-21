@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Omni-Architect Playwright QA Agent Skill",
+  "name_for_model": "omni_architect_playwright_testing_lifecycle",
+  "description_for_human": "An AI-driven Quality Assurance protocol that empowers autonomous agents to build, validate, and heal Playwright test suites.",
+  "description_for_model": "Use this skill when tasked with planning, generating, or fixing Playwright end-to-end and unit tests. It provides explicit constraints on selector hierarchy (forbidding raw CSS/XPath) and manages decentralized scenario blueprint markdown files that you must update programmatically.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "not_applicable"
+  },
+  "logo_url": "https://example.com/logo.png",
+  "contact_email": "support@example.com",
+  "legal_info_url": "https://example.com/legal"
+}
